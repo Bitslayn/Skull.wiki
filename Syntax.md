@@ -2,7 +2,7 @@
 
 # Syntax
 
-This explains each layer of the syntax from highest containing lowest, as well as the different types
+This page explains each layer of the syntax from highest containing lowest, as well as the different types
 
 Spaces and new lines are ignored outside of quoted strings, so pretty formatting isn't strict
 
