@@ -1,7 +1,5 @@
 <!-- REGION Syntax -->
 
-# Syntax
-
 This page explains each layer of the syntax from highest containing lowest, as well as the different types
 
 Spaces and new lines are ignored outside of quoted strings, so pretty formatting isn't strict
@@ -32,7 +30,7 @@ property[
 
 <!-- REGION Structure -->
 
-## Structure
+# Structure
 
 <!-- REGION blocks -->
 
@@ -116,7 +114,7 @@ key2 = value2
 <!-- ENDREGION -->
 <!-- REGION Types -->
 
-## Types
+# Types
 
 <!-- REGION strings -->
 
@@ -276,137 +274,6 @@ model[matrix:
 Booleans include `true`, `false`, and `nil`
 
 If a value is nil or unset, it will take the default of that key
-
----
-
-</details>
-
-<!-- ENDREGION -->
-
-<!-- ENDREGION -->
-
-<!-- ENDREGION -->
-<!-- REGION Classes -->
-
-## Classes
-
-<!-- REGION Color3 -->
-
-<details><summary><strong>Color3</strong></summary><br/>
-
-Extends number and string. Defines a color without alpha
-
-<details><summary><strong>Behavior</strong></summary><br/>
-
-Can take a color name,
-
-```
-white
-```
-
-a hex code with or without the #,
-
-(Use of # must be inside a quoted string)
-
-```
-ffffff
-#ffffff
-```
-
-or 3 numbers
-
-```
-1, 1, 1
-```
-
-</details>
-<details><summary><strong>Examples</strong></summary><br/>
-
-These examples use the text property
-
-Name:
-
-```
-text[color: white]
-```
-
-Hex:
-
-```
-text[color: ffffff]
-text[color: "#ffffff"]
-```
-
-Vector:
-
-```
-text[color: 1, 1, 1]
-```
-
-</details>
-
----
-
-</details>
-
-<!-- ENDREGION -->
-<!-- REGION Color4 -->
-
-<details><summary><strong>Color4</strong></summary><br/>
-
-Extends number and string. Defines a color with alpha
-
-<details><summary><strong>Behavior</strong></summary><br/>
-
-Can take a color name,
-
-```
-white
-```
-
-a hex code with or without the #,
-
-(Use of # must be inside a quoted string)
-
-```
-ffffff
-ffffffff
-#ffffff
-#ffffffff
-```
-
-or 3 to 4 numbers
-
-```
-1, 1, 1
-1, 1, 1, 1
-```
-
-</details>
-<details><summary><strong>Examples</strong></summary><br/>
-
-These examples use the text property
-
-Name:
-
-```
-text[color: white]
-```
-
-Hex:
-
-```
-text[color: ffffffff]
-text[color: "#ffffffff"]
-```
-
-Vector:
-
-```
-text[color: 1, 1, 1, 1]
-```
-
-</details>
 
 ---
 
