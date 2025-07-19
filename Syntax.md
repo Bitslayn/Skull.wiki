@@ -14,7 +14,6 @@ property[
 ]
 property[
   "This value's key is [1]";
-  enum: blue;
   string: "You're cute";
   number: 0.5;
   vector: 0, 1, 2, 3;
@@ -120,13 +119,13 @@ key2 = value2
 
 <details><summary><strong>strings</strong></summary><br/>
 
-Strings are used a lot for enums, support both ", and ' quotations, or none at all, and supports json and escaping with \\
+Strings are used a lot for fields, support both ", and ' quotations, or none at all, and supports json and escaping with \\
 
 Unquoted strings do not support the characters `#[]:;,` and don't support spaces or escaping
 
 <details><summary><strong>Behavior</strong></summary><br/>
 
-Strings can either be quoted or unquoted. Unquoted strings do not support spaces. Unquoted strings are useful for enums.
+Strings can either be quoted or unquoted. Unquoted strings do not support spaces. Unquoted strings are useful for when spaces and unsupported characters aren't needed.
 
 Unquoted (No space support):
 
@@ -174,16 +173,10 @@ Line 2]]
 
 These examples use the text property
 
-Enum:
+Unquoted:
 
 ```
 text[font: default]
-```
-
-Color:
-
-```
-text[color: #000000]
 ```
 
 Quoted:
@@ -203,6 +196,12 @@ JSON (Escaping):
 
 ```
 text['{"text":"You\'re cute"}']
+```
+
+Color:
+
+```
+text[color: #000000]
 ```
 
 </details>
