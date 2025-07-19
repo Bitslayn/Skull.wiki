@@ -14,6 +14,7 @@ property[
 ]
 property[
   "This value's key is [1]";
+  color: blue;
   string: "You're cute";
   number: 0.5;
   vector: 0, 1, 2, 3;
