@@ -90,7 +90,7 @@ text[back: true]
 
 | Aliases        | Type                      | Default |
 | -------------- | ------------------------- | ------- |
-| background, bg | Color4 (string \| number) | nil     |
+| background, bg | [Color4](#classes) (string \| number) | nil     |
 
 Sets the background color. Supports alpha
 
@@ -111,7 +111,7 @@ text[background: "#00000040"]
 
 | Aliases    | Type                      | Default    |
 | ---------- | ------------------------- | ---------- |
-| color, col | Color4 (string \| number) | 1, 1, 1, 1 |
+| color, col | [Color4](#classes) (string \| number) | 1, 1, 1, 1 |
 
 Sets the text color. Supports alpha
 
@@ -184,7 +184,7 @@ text[font: cursive]
 
 | Aliases      | Type                      | Default |
 | ------------ | ------------------------- | ------- |
-| outline, out | Color3 (string \| number) | nil     |
+| outline, out | [Color3](#classes) (string \| number) | nil     |
 
 Sets the text outline color
 
